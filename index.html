@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Town of Del Norte, Colorado | Municipal Website Concept</title>
+    <meta
+      name="description"
+      content="Interactive municipal website concept for the Town of Del Norte, Colorado — county seat of Rio Grande County, gateway to the San Juan Mountains and San Luis Valley."
+    />
+    <meta property="og:title" content="Town of Del Norte, Colorado" />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/main-DHOCMYyQ.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-B7Gdddmo.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+    <div class="a11y-bar" role="region" data-i18n-aria="a11yLabel" aria-label="Accessibility tools for Colorado HB21-1110">
+      <div class="wrap">
+        <p data-i18n="a11yLabel">Accessibility tools for Colorado HB21-1110</p>
+        <div class="a11y-controls">
+          <button type="button" data-text="default" aria-pressed="true" data-i18n="textDefault">Default text size</button>
+          <button type="button" data-text="lg" aria-pressed="false" data-i18n="textLarge">Large text</button>
+          <button type="button" data-text="xl" aria-pressed="false" data-i18n="textXL">Extra large text</button>
+          <button type="button" data-contrast-toggle aria-pressed="false" data-i18n="contrast">High contrast</button>
+          <button type="button" class="lang-toggle" data-lang-toggle data-i18n="lang">Español</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="proto-banner" id="proto-banner">
+      <div class="wrap">
+        <p data-i18n="proto">
+          Interactive Concept Prototype for Town of Del Norte, CO — Prepared by Northfield Civic Systems (RFP Response Concept; official Town photography &amp; live feeds swap in on award).
+        </p>
+        <button type="button" data-dismiss-banner data-i18n="dismiss">Dismiss</button>
+      </div>
+    </div>
+
+    <div class="alert-strip" role="region" aria-labelledby="alert-heading">
+      <div class="wrap">
+        <p id="alert-heading">
+          <strong data-i18n="alert">Water payment alert: Pay only at the official portal</strong>
+          <a href="https://www.colorado.gov/payment/delnorte">https://www.colorado.gov/payment/delnorte</a>.
+          <span data-i18n="alertDoxo">Do not use DOXO.com. The Town is not affiliated with that site.</span>
+          <span data-i18n="alertEmerg">After-hours water &amp; sewer emergency:</span>
+          <a href="tel:7198509911">719-850-9911</a>.
+        </p>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href="/">
+          <span class="brand-mark" aria-hidden="true">DN</span>
+          <span>
+            <span class="brand-name">Town of Del Norte</span>
+            <span class="brand-sub">Colorado · County Seat of Rio Grande County</span>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" data-i18n="menu">Menu</button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="/" aria-current="page" data-i18n="navHome">Home</a></li>
+            <li><a href="/government.html" data-i18n="navGov">Government</a></li>
+            <li><a href="/services.html" data-i18n="navServices">Services</a></li>
+            <li><a href="/meetings.html" data-i18n="navMeetings">Meetings</a></li>
+            <li><a href="/visit.html" data-i18n="navVisit">Visit</a></li>
+            <li><a href="/contact.html" data-i18n="navContact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          src="/images/del-norte-sangres.jpg"
+          alt="The town of Del Norte from Lookout Mountain, looking east toward the Sangre de Cristo Range"
+          width="960"
+          height="540"
+        />
+        <div class="hero-overlay">
+          <div class="hero-copy">
+            <p class="kicker">Gateway to the San Juan Mountains &amp; San Luis Valley</p>
+            <h1 id="hero-title">Town of Del Norte, Colorado</h1>
+            <ul class="hero-meta">
+              <li>Founded 1871 · Incorporated 1872</li>
+              <li>Elevation 7,884 ft</li>
+              <li>Rio Grande County seat</li>
+            </ul>
+            <form class="search-panel" data-search-form role="search">
+              <label for="home-search" data-i18n="searchLabel">Search Town services, permits, meetings, and FAQs</label>
+              <div class="search-row">
+                <input
+                  id="home-search"
+                  data-search-input
+                  data-i18n-placeholder="searchPlaceholder"
+                  type="search"
+                  name="q"
+                  autocomplete="off"
+                  placeholder="Try water, permit, board, mosquito, riverfront…"
+                />
+                <button type="submit" data-i18n="searchButton">Search</button>
+              </div>
+              <div class="search-results" data-search-results hidden></div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="actions-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Resident services</p>
+            <h2 id="actions-title">Quick actions for Del Norte residents</h2>
+            <p class="lede">Pay a bill, find the next Board meeting, start a permit, or report a public works issue without hunting through old menus.</p>
+          </div>
+          <div class="tile-grid">
+            <article class="tile">
+              <h3>Pay Water &amp; Utility Bill</h3>
+              <p>Use only the official Colorado portal. The Town is not affiliated with DOXO.com.</p>
+              <a class="tile-link" href="https://www.colorado.gov/payment/delnorte">Pay at colorado.gov/payment/delnorte</a>
+            </article>
+            <article class="tile">
+              <h3>Town Board Agendas &amp; Zoom</h3>
+              <p>Second Wednesday at 6:00 p.m. Next meetings: Jan 13, Feb 10, Mar 10, Apr 14, and May 12, 2027.</p>
+              <a class="tile-link" href="/meetings.html">View agendas and Zoom details</a>
+            </article>
+            <article class="tile">
+              <h3>Permits, Forms &amp; Applications</h3>
+              <p>Building and zoning, business licenses, water taps, and CORA public records requests.</p>
+              <a class="tile-link" href="/services.html#permits">Open the permit catalog</a>
+            </article>
+            <article class="tile">
+              <h3>Report an Issue / Public Works</h3>
+              <p>Streets, drainage, snow, water, and sewer. Town Shop 719-850-1968.</p>
+              <a class="tile-link" href="/services.html#report">Report a public works issue</a>
+            </article>
+            <article class="tile">
+              <h3>Parks, Trails &amp; Riverfront</h3>
+              <p>Lookout “D” Mountain trails and the Rio Grande Riverfront Project near North Park.</p>
+              <a class="tile-link" href="/visit.html">Explore parks and landmarks</a>
+            </article>
+            <article class="tile">
+              <h3>Emergency &amp; Watering Schedule</h3>
+              <p>After-hours water and sewer: 719-850-9911. Check your watering days below.</p>
+              <a class="tile-link" href="#watering">Look up watering days</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="watering" aria-labelledby="watering-title">
+        <div class="wrap two-col">
+          <div class="panel">
+            <p class="kicker">Town notices lookup</p>
+            <h2 id="watering-title">Watering-day lookup</h2>
+            <p>Town addresses follow the Highway 160 schedule. Watering is allowed 6–10 a.m. and 6–10 p.m. Friday is reserved for Town Parks.</p>
+            <fieldset>
+              <legend>Where is your Town address?</legend>
+              <div class="choice-row">
+                <label>
+                  <input type="radio" name="watering-side" value="north" checked />
+                  North of Hwy 160
+                </label>
+                <label>
+                  <input type="radio" name="watering-side" value="south" />
+                  South of Hwy 160
+                </label>
+              </div>
+            </fieldset>
+            <div class="lookup-result" data-watering-result aria-live="polite"></div>
+          </div>
+          <div class="panel" id="notices">
+            <p class="kicker">Current Town notices</p>
+            <h2>Seasonal and utility notices</h2>
+            <ul class="notice-list">
+              <li><strong>Mosquito control:</strong> Public Works sprays Tuesday and Thursday evenings, June through August, weather permitting. Close windows and keep children inside during spraying.</li>
+              <li><strong>Weed control:</strong> Residents are responsible for weeds in yards, alleys, and right-of-ways.</li>
+              <li><strong>Water quality reports:</strong> Annual drinking water reports for 2024 and 2025 are available from the Town. Call 719-657-2708 with questions.</li>
+              <li><strong>Water line compliance:</strong> See the Town’s water line reporting information through Public Works.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="riverfront-title">
+        <div class="wrap split">
+          <figure class="photo-frame">
+            <img
+              src="/images/riverfront.jpg"
+              alt="General view of the Del Norte Riverfront Project on the Rio Grande"
+              width="1280"
+              height="688"
+            />
+            <figcaption>Del Norte Riverfront Project on the Rio Grande. Photo: Jeffrey Beall, CC BY 4.0.</figcaption>
+          </figure>
+          <div>
+            <p class="kicker">Community spotlight</p>
+            <h2 id="riverfront-title">Del Norte Riverfront &amp; Riverwalk Project</h2>
+            <p>
+              The Riverfront Project improves recreation, river access, and riparian habitat on the Rio Grande near North Park. It reconnects San Luis Valley residents and visitors with the river that sustains the valley.
+            </p>
+            <p>
+              Phase 1, completed in 2020/2021, opened access on both banks next to Colorado Highway 112. The whitewater feature, fish ladder, boat ramp, and ADA picnic area are the public face of that work.
+            </p>
+            <a class="btn btn-secondary" href="/visit.html#riverfront">Read the project overview</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" aria-labelledby="landmarks-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Historic Del Norte</p>
+            <h2 id="landmarks-title">Landmarks of the county seat</h2>
+          </div>
+          <div class="landmark-grid">
+            <article class="landmark">
+              <img src="/images/windsor-hotel.jpg" alt="The historic Windsor Hotel at 605 Grand Avenue in Del Norte" width="1280" height="705" />
+              <div>
+                <h3>Windsor Hotel, 1874</h3>
+                <p>Built in 1874, the Windsor is the oldest operating hotel in Colorado.</p>
+              </div>
+            </article>
+            <article class="landmark">
+              <img src="/images/d-mountain.jpg" alt="Columbia Trailhead on the Lookout Mountain trail system in Del Norte" width="1280" height="720" />
+              <div>
+                <h3>Lookout “D” Mountain</h3>
+                <p>Eight miles of Town park trails rise from 7,884 feet to the 8,475-foot summit.</p>
+              </div>
+            </article>
+            <article class="landmark">
+              <img src="/images/courthouse.jpg" alt="Rio Grande County Courthouse at 965 6th Street in Del Norte" width="1280" height="705" />
+              <div>
+                <h3>Rio Grande County Courthouse</h3>
+                <p>Del Norte is the county seat. The courthouse stands at 965 6th Street.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="calendar" aria-labelledby="calendar-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Town calendar</p>
+            <h2 id="calendar-title">Meetings and community dates</h2>
+            <p class="lede">Filter by Town Board, public hearings, parks and recreation, or community events. Board meetings include Zoom details and an agenda packet preview.</p>
+          </div>
+          <div class="filter-row" role="group" aria-label="Filter calendar">
+            <button type="button" data-cal-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-cal-filter="board" aria-pressed="false">Town Board</button>
+            <button type="button" data-cal-filter="hearing" aria-pressed="false">Public Hearings</button>
+            <button type="button" data-cal-filter="parks" aria-pressed="false">Parks &amp; Rec</button>
+            <button type="button" data-cal-filter="community" aria-pressed="false">Community Events</button>
+          </div>
+          <div class="calendar-list" data-calendar-list></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <h2>Town Hall</h2>
+          <p>140 Spruce Street, P.O. Box 249, Del Norte, CO 81132</p>
+          <p>Phone <a href="tel:7196572708">719-657-2708</a></p>
+          <p>Water/Sewer Emergency <a href="tel:7198509911">719-850-9911</a></p>
+        </div>
+        <div>
+          <h2>Visit Town Hall</h2>
+          <figure class="photo-frame">
+            <img src="/images/town-hall.jpg" alt="Del Norte Town Hall at 140 Spruce Street, the former Denver and Rio Grande Western Railroad depot" width="1280" height="682" />
+          </figure>
+        </div>
+        <div>
+          <h2>This prototype</h2>
+          <p>Concept prototype by Northfield Civic Systems.</p>
+          <p><a href="/accessibility.html">Accessibility statement</a></p>
+        </div>
+      </div>
+      <div class="wrap photo-credits">
+        <p>Photographs are CC BY / CC BY-SA Wikimedia Commons images of Del Norte and will be swapped for official Town photography upon award.</p>
+        <ul>
+          <li>Del Norte &amp; Sangres and D Mountain trailhead: C caudill1, CC BY-SA 4.0</li>
+          <li>Town Hall, Riverfront Project, Windsor Hotel, Del Norte Peak, and Rio Grande County Courthouse: Jeffrey Beall, CC BY 4.0</li>
+        </ul>
+      </div>
+    </footer>
+
+    <div class="modal" id="info-modal" hidden>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div data-modal-body></div>
+        <button type="button" class="btn" data-modal-close>Close</button>
+      </div>
+    </div>
+  </body>
+</html>
